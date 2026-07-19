@@ -32,3 +32,8 @@ typedef struct{
 ## Archivo de prueba
 
 El repositorio incluye `libros.dat` con registros precargados para facilitar las pruebas.
+## Compilación
+
+```bash
+gcc codigoSGB.c -o biblioteca
+```
